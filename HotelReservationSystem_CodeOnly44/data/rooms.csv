@@ -1,0 +1,10 @@
+roomNumber,roomType,pricePerNight,housekeeping,floor,beds,maxGuests,amenities,photo
+101,Single,1500.0,Needs Cleaning,1,1,2,WiFi; TV; Aircon,
+102,Single,1500.0,Clean,1,1,2,WiFi; TV; Aircon,
+201,Double,2500.0,Clean,2,2,4,WiFi; TV; Aircon; Mini fridge,
+202,Double,2500.0,Clean,2,2,4,WiFi; TV; Aircon; Mini fridge,
+301,Deluxe,4500.0,Clean,3,2,4,WiFi; Smart TV; Aircon; Bathtub; City view,
+302,Deluxe,5000.0,Clean,3,2,4,WiFi; Smart TV; Aircon; Bathtub; Balcony,
+401,Family,6500.0,Clean,4,3,6,WiFi; Smart TV; Aircon; Sofa bed; Kitchenette,
+501,Suite,8000.0,Clean,5,2,4,WiFi; Smart TV; Aircon; Living area; Bathtub; City view,
+601,Presidential Suite,15000.0,Clean,6,3,6,WiFi; Smart TV; Aircon; Living area; Bathtub; Butler service; Panoramic view,

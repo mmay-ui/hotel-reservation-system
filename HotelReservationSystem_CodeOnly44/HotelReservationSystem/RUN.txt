@@ -1,0 +1,1 @@
+Run: double-click run.bat (Windows) or ./run.sh (Linux/Mac). Needs Java 11+. Login: admin/admin123 or reception/reception123.

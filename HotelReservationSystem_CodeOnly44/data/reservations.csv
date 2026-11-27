@@ -1,0 +1,2 @@
+reservationId,guestName,contactNumber,roomNumber,ratePerNight,checkIn,checkOut,status,numGuests,roomCharge,discountPercent,vatPercent,source,email,idType,idNumber
+RES-0001,fbbh,09865477877554,101,1500.0,2026-11-26,2026-11-27,Checked-Out,1,1500.0,0.0,12.0,Front Desk,maeorua060506@gmail.com,Passport,134257
